@@ -11,6 +11,14 @@ they can be checked and reproduced. Both systems were booted from unmodified,
 checksum-verified release images; nothing was slimmed down, no services were
 disabled to lower the numbers, and the same measurement code was used for both.
 
+::: warning Mind the slop
+This write-up is an entirely AI-generated summary of the benchmarks we ran, so
+mind the slop: the measurements, commands, hashes and raw JSON are real data
+produced by our test runs, but the prose explaining them was written by an AI
+and may contain mistakes. Verify any claim against the
+[raw data](#reference-harness-and-raw-data) before relying on it.
+:::
+
 ## Results
 
 | Measurement | instantOS 2026.11.17 | Omarchy 4.5.0 |
