@@ -1,0 +1,51 @@
+{
+  "measured": "2026-11",
+  "method": "QEMU 8.2.2, TCG, no KVM, no GPU acceleration; meminfo sampled after the desktop settled",
+  "definition": {
+    "minimum_ram": "smallest guest RAM where the desktop runs with zero swap",
+    "idle_ram": "MemTotal - MemAvailable from /proc/meminfo with the desktop idle"
+  },
+  "systems": {
+    "instantos": {
+      "version": "2026.11.17",
+      "artifact": "instantos-2026.11.17-x86_64.iso",
+      "sha256": "c812c9801cf17c9ab9acbad1e6c556b96a8b1392feaa470e6d463f043803c9a5",
+      "source": "live ISO (minimum), installed system (idle)",
+      "minimum_ram_mb": 576,
+      "minimum_swap_mb": 0,
+      "idle_ram_mb": 487,
+      "idle_guest_ram_mb": 4096,
+      "idle_variant": "installed desktop, welcome app closed",
+      "live_iso_idle_with_welcome_mb": 652,
+      "installed_512_swap_mb": 36,
+      "notes": "576 MB confirmed with -vga virtio and instantWM/greetd active; 568 MB fails during initramfs unpack. Installed desktop at 512 MB runs but uses 36 MB swap."
+    },
+    "omarchy": {
+      "version": "4.5.0",
+      "artifact": "omarchy-4.5.0-x86.iso",
+      "sha256": "5d6288bc57f96f6231719830457582c846a2291985201c36a9a7d1216978b00f",
+      "source": "installed system",
+      "minimum_ram_mb": 2048,
+      "minimum_swap_mb": 0,
+      "idle_ram_mb": 1532,
+      "idle_guest_ram_mb": 4096,
+      "notes": "test VM installed unencrypted; SDDM autologin into hyprland-uwsm; 1.5 GiB and 1 GiB run but swap"
+    }
+  },
+  "swap_samples": {
+    "omarchy_1536_mb_guest": 347,
+    "omarchy_1024_mb_guest": 380
+  },
+  "raw": [
+    "instantos-min-576.json",
+    "instantos-568-fail.json",
+    "instantos-live-idle-4g.json",
+    "instantos-installed-idle-4g.json",
+    "instantos-installed-idle-4g-welcome.json",
+    "instantos-installed-512.json",
+    "omarchy-min-2g.json",
+    "omarchy-idle-4g.json",
+    "omarchy-1536.json",
+    "omarchy-1024.json"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "tag": "virtio-4g-4cpu",
+  "ram_mib": 4096,
+  "qemu": "qemu-system-x86_64 -name virtio-4g-4cpu -m 4096 -smp 4 -display none -serial file:/home/benjamin/stuff/resource-experiments/virtio-4g-4cpu.serial -monitor none -no-reboot -machine pc -vga virtio -kernel /home/benjamin/stuff/resource-experiments/boot/virtio-4g-4cpu-vmlinuz -initrd /home/benjamin/stuff/resource-experiments/boot/virtio-4g-4cpu-initrd.img -append console=ttyS0,115200 systemd.show_status=1 archisobasedir=instos archisosearchuuid=2026-11-17-16-36-47-00 -drive file=instantos-2026.11.17-live.iso,media=cdrom,readonly=on,if=ide -netdev user,id=n1,hostfwd=tcp::2224-:22 -device virtio-net-pci,netdev=n1",
+  "start": 1796144553.1342678,
+  "ssh_ready": true,
+  "ssh_ready_s": 200.3,
+  "probe_rc": 0,
+  "probe_output": "WMX=800 /usr/bin/instantwm --backend drm\nGREETD=active\nMemTotal:        3999652 kB\nMemFree:         1402088 kB\nMemAvailable:    3340824 kB\n               total        used        free      shared  buff/cache   available\nMem:            3905         639        1369          62        2185        3266\nSwap:              0           0           0\n",
+  "probe_stderr": "Warning: Permanently added '[127.0.0.1]:2224' (ED25519) to the list of known hosts.\n",
+  "duration_s": 324.9
+}

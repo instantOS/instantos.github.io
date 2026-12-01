@@ -9,6 +9,8 @@ import releases from './releases.json' with { type: 'json' }
 export default defineConfig({
   title: 'instantOS',
   description: 'instantOS website and docs',
+  // Raw benchmark data and harness scripts live in public/benchmarks/.
+  ignoreDeadLinks: [/^\/benchmarks\/.*\.(?:py|json)$/],
   head: [
     ['link', { rel: 'icon', href: '/favicon.ico' }],
     ['link', { rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png' }],

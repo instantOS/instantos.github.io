@@ -1,0 +1,12 @@
+{
+  "tag": "virtio-576",
+  "ram_mib": 576,
+  "qemu": "qemu-system-x86_64 -name virtio-576 -m 576 -smp 2 -display none -serial file:/home/benjamin/stuff/resource-experiments/virtio-576.serial -monitor none -no-reboot -machine pc -vga virtio -kernel /home/benjamin/stuff/resource-experiments/boot/virtio-576-vmlinuz -initrd /home/benjamin/stuff/resource-experiments/boot/virtio-576-initrd.img -append console=ttyS0,115200 systemd.show_status=1 archisobasedir=instos archisosearchuuid=2026-11-17-16-36-47-00 -drive file=instantos-2026.11.17-live.iso,media=cdrom,readonly=on,if=ide -netdev user,id=n1,hostfwd=tcp::2222-:22 -device virtio-net-pci,netdev=n1",
+  "start": 1796083104.644785,
+  "ssh_ready": true,
+  "ssh_ready_s": 228.6,
+  "probe_rc": 0,
+  "probe_output": "WMX=745 /usr/bin/instantwm --backend drm\nGREETD=active\nMemTotal:         522688 kB\nMemFree:            9560 kB\nMemAvailable:     371928 kB\n               total        used        free      shared  buff/cache   available\nMem:             510         147          16          13         382         362\nSwap:              0           0           0\n",
+  "probe_stderr": "Warning: Permanently added '[127.0.0.1]:2222' (ED25519) to the list of known hosts.\n",
+  "duration_s": 426.0
+}

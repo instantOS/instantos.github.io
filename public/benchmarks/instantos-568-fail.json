@@ -1,0 +1,16 @@
+{
+  "tag": "live-568",
+  "ram_mib": 568,
+  "iso": "instantos-2026.11.17-live.iso",
+  "disk": null,
+  "cmdline": "console=ttyS0,115200 systemd.show_status=1 archisobasedir=instos archisosearchuuid=2026-11-17-16-36-47-00",
+  "qemu": "qemu-system-x86_64 -name live-568 -m 568 -smp 2 -display none -serial stdio -monitor none -no-reboot -machine pc -vga cirrus -kernel /home/benjamin/stuff/resource-experiments/boot/live-568-vmlinuz -initrd /home/benjamin/stuff/resource-experiments/boot/live-568-initrd.img -append console=ttyS0,115200 systemd.show_status=1 archisobasedir=instos archisosearchuuid=2026-11-17-16-36-47-00 -drive file=instantos-2026.11.17-live.iso,media=cdrom,readonly=on,if=ide",
+  "start": 1796065984.9002383,
+  "booted": false,
+  "login": false,
+  "probe_ok": false,
+  "login_elapsed_s": 420.0,
+  "error": "timeout waiting for login",
+  "end": 1796066405.0494192,
+  "duration_s": 420.1
+}

@@ -1,0 +1,12 @@
+{
+  "tag": "inst-4g-nowelcome",
+  "ram_mib": 4096,
+  "qemu": "qemu-system-x86_64 -name inst-4g-nowelcome -m 4096 -smp 4 -display none -vga virtio -serial stdio -monitor none -no-reboot -machine pc -kernel /home/benjamin/stuff/resource-experiments/boot/inst-vmlinuz -initrd /home/benjamin/stuff/resource-experiments/boot/inst-initramfs.img -append root=UUID=970f8ee8-8338-484a-b286-22ce7fd0e3bf rw rootflags=subvol=@ console=ttyS0,115200 systemd.show_status=1 -drive file=/home/benjamin/stuff/resource-experiments/instantos-target.qcow2,if=virtio,format=qcow2 -netdev user,id=n1 -device virtio-net-pci,netdev=n1",
+  "start": 1796150629.0069952,
+  "login_s": 50.2,
+  "password_prompt": true,
+  "shell": true,
+  "pre_probe": "pkill -x terminal; pkill -x kitten; true",
+  "probe_output": "\r\r\n%\u001b(B                                                                               \r \r\r\u001b(B~ \uf054 e\becho \"### WM\"; pgrep -a -x instantwm; echo \"### TERM\"; pgrep -a -x terminal; \r\r pgrep -a -x kitten; echo \"### MEM\"; grep -E \"MemTotal|MemFree|MemAvailable\" /pr \ro\roc/meminfo; free -m; echo \"### TOP\"; ps -eo pid,rss,comm --sort=-rss | head -18; \r\r echo \"### PROBE_DONE\"echo \"### WM\"pgrepecho \"### TERM\"pgrep\r pgrepecho \"### MEM\"grep\"MemTotal|MemFree|MemAvailable\" /proc/meminfofreeecho \"### TOP\"pshead\r echo \"### PROBE_DONE\"\r\r\r\n### WM\r\r\n396 instantwm --backend drm\r\r\n### TERM\r\r\n### MEM\r\r\nMemTotal:        3999608 kB\r\r\nMemFree:         2430336 kB\r\r\nMemAvailable:    3500248 kB\r\r\n               total        used        free      shared  buff/cache   available\r\r\nMem:            3905         487        2373          13        1280        3418\r\r\nSwap:           4095           0        4095\r\r\n### TOP\r\r\n    PID   RSS COMMAND\r\r\n    396 187644 instantwm\r\r\n    592 28852 xdg-desktop-por\r\r\n    431 20136 i3status-rs\r\r\n    444 18692 wireplumber\r\r\n    529 16868 xdg-desktop-por\r\r\n      1 16828 systemd\r\r\n    230 14804 systemd-journal\r\r\n    364 13528 gdm-session-wor\r\r\n    374 13196 systemd\r\r\n    610 12840 gvfsd\r\r\n    265 12472 systemd-udevd\r\r\n    466 10604 upowerd\r\r\n    443 10016 pipewire\r\r\n    336  9820 gdm\r\r\n    350  9732 polkitd\r\r\n    449  9152 mako\r\r\n    463  8880 login\r\r\n",
+  "duration_s": 187.8
+}

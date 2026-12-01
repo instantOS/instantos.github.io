@@ -9,6 +9,7 @@
     ".vitepress/releases.json",
     "public/install",
     "public/install.sh",
+    "public/benchmarks",
     "*.md"
   ]
 }

@@ -1,0 +1,12 @@
+{
+  "tag": "inst-512",
+  "ram_mib": 512,
+  "qemu": "qemu-system-x86_64 -name inst-512 -m 512 -smp 4 -display none -vga virtio -serial stdio -monitor none -no-reboot -machine pc -kernel /home/benjamin/stuff/resource-experiments/boot/inst-vmlinuz -initrd /home/benjamin/stuff/resource-experiments/boot/inst-initramfs.img -append root=UUID=970f8ee8-8338-484a-b286-22ce7fd0e3bf rw rootflags=subvol=@ console=ttyS0,115200 systemd.show_status=1 -drive file=/home/benjamin/stuff/resource-experiments/instantos-target.qcow2,if=virtio,format=qcow2 -netdev user,id=n1 -device virtio-net-pci,netdev=n1",
+  "start": 1796150827.5396564,
+  "login_s": 49.1,
+  "password_prompt": true,
+  "shell": true,
+  "pre_probe": "pkill -x terminal; pkill -x kitten; true",
+  "probe_output": "\r\r\n%\u001b(B                                                                               \r \r\r\u001b(B~ \uf054 e\becho \"### WM\"; pgrep -a -x instantwm; echo \"### MEM\"; grep -E \"MemTotal|MemF \rr\rree|MemAvailable\" /proc/meminfo; free -m; echo \"### PROBE_DONE\"echo \"### WM\"pgrepecho \"### MEM\"grep\"MemTotal|MemFree|MemAvailable\" /proc/meminfofreeecho \"### PROBE_DONE\"\r\r\r\n### WM\r\r\n366 instantwm --backend drm\r\r\n### MEM\r\r\nMemTotal:         458624 kB\r\r\nMemFree:            5668 kB\r\r\nMemAvailable:     284248 kB\r\r\n               total        used        free      shared  buff/cache   available\r\r\nMem:             447         170           5          12         297         277\r\r\nSwap:           4095          36        4059\r\r\n",
+  "duration_s": 238.0
+}
