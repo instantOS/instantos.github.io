@@ -32,10 +32,7 @@ function width(mb: number) {
 <template>
   <section class="resource-comparison" aria-labelledby="resource-usage">
     <div class="resource-heading">
-      <div>
-        <h2 id="resource-usage">Light on resources</h2>
-        <p class="resource-subtitle">Measured on the same VM. Lower is better.</p>
-      </div>
+      <h2 id="resource-usage">Light on resources</h2>
       <p
         class="resource-highlight"
         :aria-label="`About ${idleRatio} times less idle RAM than Omarchy`"
@@ -88,7 +85,8 @@ function width(mb: number) {
     </div>
 
     <p class="resource-source">
-      November 2026 benchmark Idle: installed desktops with the welcome app closed.
+      November 2026 benchmark. Measured on the same VM, lower is better.
+      Idle: installed desktops with the welcome app closed.
       <a :href="withBase('/benchmarks')">How we measured this and how to reproduce it →</a>
     </p>
 
@@ -145,12 +143,6 @@ function width(mb: number) {
   font-size: clamp(24px, 4vw, 36px);
   line-height: 1.12;
   scroll-margin-top: calc(var(--vp-nav-height) + 24px);
-}
-
-.resource-subtitle {
-  margin: 8px 0 0;
-  color: var(--vp-c-text-2);
-  font-size: 15px;
 }
 
 .resource-highlight {
