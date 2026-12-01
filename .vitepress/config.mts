@@ -5,6 +5,11 @@ import { keyboardShortcutsPlugin } from './plugins/keyboard-shortcuts.mjs'
 import { RELEASES_PAGE } from './downloads.mjs'
 import releases from './releases.json' with { type: 'json' }
 
+// Links to public files (.py/.json harness scripts) are not pages. Without
+// this, the client router treats unknown extensions as HTML and appends
+// .html, turning /benchmarks/foo.py into a 404.
+process.env.VITE_EXTRA_EXTENSIONS ||= 'py'
+
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   title: 'instantOS',
