@@ -34,9 +34,7 @@ function width(mb: number) {
     <div class="resource-heading">
       <div>
         <h2 id="resource-usage">Light on resources</h2>
-        <p class="resource-subtitle">
-          Measured on the same VM, with the desktop running. Lower is better.
-        </p>
+        <p class="resource-subtitle">Measured on the same VM. Lower is better.</p>
       </div>
       <p
         class="resource-highlight"
@@ -90,10 +88,7 @@ function width(mb: number) {
     </div>
 
     <p class="resource-source">
-      November 2026 benchmark in QEMU with no GPU acceleration. Minimum: instantOS 2026.11.17 live
-      ISO, Omarchy 4.5.0 installed. Idle: installed desktops with the welcome app closed. “Minimum”
-      means the desktop runs without swapping. Exact figures: instantOS 576&nbsp;MB / 487&nbsp;MB,
-      Omarchy 2048&nbsp;MB / 1532&nbsp;MB.
+      November 2026 benchmark Idle: installed desktops with the welcome app closed.
       <a :href="withBase('/benchmarks')">How we measured this and how to reproduce it →</a>
     </p>
 

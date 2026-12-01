@@ -84,7 +84,8 @@ const cards = computed(() => [
 
     <p v-if="generatedDate" class="instantos-downloads__stamp">
       Version information last checked on
-      <time :datetime="releases.generatedAt">{{ generatedDate }}</time>.
+      <time :datetime="releases.generatedAt">{{ generatedDate }}</time
+      >.
     </p>
   </div>
 </template>
